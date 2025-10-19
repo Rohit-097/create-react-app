@@ -1,0 +1,41 @@
+.top-container{
+    background-color: rgb(61, 224, 239);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tododiv{
+    padding: 10px 20px;
+    background-color: rgba(128, 128, 128, 0.769);
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.header{
+    margin: 15px 0px;
+    text-shadow:
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black;
+    font-weight: bolder;
+    color: rgb(254, 79, 4);
+}
+
+.li{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+
+.addtodobtn{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px ;
+    cursor: pointer;
+}
